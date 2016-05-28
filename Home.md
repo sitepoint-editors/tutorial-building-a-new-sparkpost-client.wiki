@@ -16,4 +16,5 @@
                 json_encode(["foo" => "bar"])
             );
           ```
-         So getBody of $response = json_encode(["foo" => "bar"]).
+         
+          So getBody of $response = json_encode(["foo" => "bar"]).
