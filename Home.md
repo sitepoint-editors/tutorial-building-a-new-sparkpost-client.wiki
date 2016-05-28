@@ -1,5 +1,5 @@
 
-#### Explain some point:
+#### Explain some points:
 
 * Mockery::mock(GuzzleClient::class) create fake class inherit from GuzzleClient
 
